@@ -1,12 +1,12 @@
 {
-    "version": "3.22.5",
+    "version": "3.22.6",
     "description": "SystemLink Integrator CLI",
     "homepage": "https://github.com/ni-kismet/systemlink-cli",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ni-kismet/systemlink-cli/releases/download/v3.22.5/slcli.zip",
-            "hash": "F3985FF1AF83C239ADF12224A7D0E4C840732267742BA5E98E7A70EBFF674511"
+            "url": "https://github.com/ni-kismet/systemlink-cli/releases/download/v3.22.6/slcli.zip",
+            "hash": "8531494BA02373B61E7078AC765CC12EF97BFB0CED3A5844FAD34867F03710B2"
         }
     },
     "extract_dir": "slcli",
